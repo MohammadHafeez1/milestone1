@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kudla Tourism</title>
+</head>
+<style>
+    * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #8cb4e1 0%, #2491f0 100%);
+            min-height: 100vh;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1.5rem 3rem;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .headtext {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #667eea;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .navlinks {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .navlinks a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+        .navlinks a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background: #667eea;
+            transition: width 0.3s ease;
+        }
+
+        .navlinks a:hover {
+            color: #667eea;
+        }
+
+        .navlinks a:hover::after {
+            width: 100%;
+        }
+</style>
+<body>
+    <header>
+        <nav>
+            <p class="headtext">Kudla Tourism</p>
+            <div>
+            <ul class="navlinks">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="posts.html">Posts</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="userguide.html">Guide</a></li>
+            </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        
+    </main>
+    
+</body>
+</html>
